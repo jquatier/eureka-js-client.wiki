@@ -1,5 +1,3 @@
-# Running a local Eureka server
-
 If you're making changes to this module or you just want to test it out, you might want to run your own Eureka server locally for your client to connect to. The easiest way to do that is to run the [Eureka Docker image](https://hub.docker.com/r/netflixoss/eureka/).
 
 ### Run the server image
