@@ -2,7 +2,7 @@ If you're making changes to this module or you just want to test it out, you mig
 
 ### Run the server image
 ```shell
-docker run -d --name eureka -d netflixoss/eureka:1.1.147
+docker run -d --name eureka netflixoss/eureka:1.1.147
 ```
 
 ### Access the status page
